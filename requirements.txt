@@ -1,0 +1,20 @@
+# Receipt Scanner - Requirements
+# Note: If you encounter issues with Kivy on Windows with Python 3.13,
+# consider using Python 3.11 or 3.12 instead.
+
+# For Windows Python 3.11-3.12:
+kivy[base]==2.3.0
+
+# For all platforms:
+Pillow==10.4.0
+opencv-python==4.10.0.84
+numpy==1.26.4
+
+# OCR Engines (install at least one):
+easyocr>=1.7.0  # Recommended - pure Python, no external dependencies needed
+pytesseract==0.3.13  # Alternative - requires Tesseract binary installation
+
+# Windows-specific Kivy dependencies (will be installed automatically)
+# kivy_deps.sdl2~=0.8.0
+# kivy_deps.glew~=0.3.1
+# kivy_deps.angle~=0.4.0
